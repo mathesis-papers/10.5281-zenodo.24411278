@@ -31,6 +31,7 @@
     "concept_doi": "10.5281/zenodo.24411278",
     "current_version": 2,
     "doi": "10.5281/zenodo.24411279",
+    "kind": "note",
     "lean_source": {
       "revision": "3378450a2176909e857354ab064dde6ec7679b71",
       "url": "https://github.com/the-omega-institute/trureturing/blob/3378450a2176909e857354ab064dde6ec7679b71/D5/S3/ArithSums/GrouxA120069Denominator.lean"
@@ -55,10 +56,12 @@
     "title": "Catalan formula corrections and short proofs of Groux's and Staunton's conjectures",
     "versions": [
       {
+        "changelog": null,
         "previous_version": null,
         "published_on": "2026-11-23T05:39:08.536581766Z",
         "revision": "2",
-        "version": 2
+        "version": 2,
+        "version_label": null
       }
     ],
     "work": "groux-catalan-denominators"
